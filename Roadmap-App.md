@@ -9,7 +9,7 @@
 - ~~Тестовое подключение фреймворков с графиком.~~
 - ~~Настройка и тест sqllite~~
 
-### 0.1.0+ Alpha
+### 0.1.0+ Alpha -> В работе.
 - ~~Многопоточная трассировка.~~
 - ~~Добавление юнит-тестов.~~
 - ~~Подключение библиотеки Material Desing~~
@@ -64,7 +64,7 @@
 - ~~Test connection of frameworks with a graph.~~
 - ~~sqllite setup and test~~
 
-### 0.1.0+ Alpha
+### 0.1.0+ Alpha -> In Progress.
 - ~~Multithreaded tracing.~~
 - ~~Adding unit tests.~~
 - ~~Connecting the Material Desing library~~
