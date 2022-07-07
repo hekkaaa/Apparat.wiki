@@ -23,7 +23,7 @@
 - Миграция Services классов в отдельную библиотеку.
 - Написание тестов на отдельный "Бизнес" слой.
 
-### 1.0.0+ Beta -> Release
+### 1.0.0+ (переход из Beta -> Release)
 - Изменение интерфейса главного окна справа.
 - Добавление текстовой вкладке на панели с минимальным анализом по трассировки.
 - Подсветка "хопа" с процентом потерь более 2%.
@@ -78,7 +78,7 @@ Preferably:
 - Migration of Services classes to a separate library.
 - Writing tests on a separate "Business" layer.
 
-### 1.0.0+ Beta -> Release
+### 1.0.0+ (transition from Beta -> Release)
 - Changing the interface of the main window on the right.
 - Adding a text tab to the panel with minimal analysis by tracing.
 - Illumination of the "hop" with a loss percentage of more than 2%.
