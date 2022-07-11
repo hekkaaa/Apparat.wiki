@@ -26,6 +26,7 @@
 ### 1.0.0+ (переход из Beta -> Release)
 - Изменение интерфейса главного окна справа.
 - Добавление текстовой вкладке на панели с минимальным анализом по трассировки.
+- Прелоадер в datagrid пока идет получение данных в таблицу.
 - Подсветка "хопа" с процентом потерь более 2%.
 - Внедрение отдельной библиотеки "NetWorkersAnalyst" для анализа данных в потоке.
 - Иные запросы пользователей.
@@ -81,6 +82,7 @@ Preferably:
 ### 1.0.0+ (transition from Beta -> Release)
 - Changing the interface of the main window on the right.
 - Adding a text tab to the panel with minimal analysis by tracing.
+- Preloader in datagrid while data is being received into the table.
 - Illumination of the "hop" with a loss percentage of more than 2%.
 - Implementation of a separate library "NetWorkersAnalyst" for data analysis in a stream.
 - Other user requests.
