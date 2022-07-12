@@ -46,6 +46,7 @@
 ### 1.2.0+
 - Введение новых функций "NetWorkersAnalyst" как оповещение о потерях на хопе.
 - Удаленное обновление.
+- Добавление инсталяции ПО.
 - Смена языка Ru/En.
 - Темная тема.
 - Иные запросы пользователей.
@@ -102,6 +103,7 @@ Preferably:
 ### 1.2.0+
 - Introduction of new "NetWorkersAnalyst" functions as a notification of losses on hop.
 - Remote update.
+- Adding software installation.
 - Language change Ru/En.
 - Dark theme.
 - Other user requests.
