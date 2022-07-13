@@ -15,8 +15,8 @@
 - ~~Подключение библиотеки Material Desing~~
 - ~~Сохранение хостнеймов.~~
 - Рефакторинг кода.
-- Добавление логирования.
-- Автоматическое создание папок для окружения.
+- ~~Добавление логирования.~~
+- ~~Автоматическое создание папок для окружения.~~
 - Иные запросы пользователей.
 
 Желательно:
@@ -25,7 +25,8 @@
 
 ### 1.0.0+ (переход из Beta -> Release)
 - Изменение интерфейса главного окна справа.
-- Добавление текстовой вкладке на панели с минимальным анализом по трассировки.
+- Добавление вкладки анализа, с информацией о текущей трассировки (_пример: время когда был максимальный пинг последний раз. Время последнего потеряного пакета_). **концепция уточняется**.
+- Сохранение в левой панели уже добавленных хостов (подгрузка не истории, а самих объектов).
 - Прелоадер в datagrid пока идет получение данных в таблицу.
 - Подсветка "хопа" с процентом потерь более 2%.
 - Внедрение отдельной библиотеки "NetWorkersAnalyst" для анализа данных в потоке.
@@ -72,8 +73,8 @@
 - ~~Connecting the Material Desing library~~
 - ~~Saving hostnames.~~
 - Code refactoring.
-- Adding logging.
-- Automatic creation of folders for the environment.
+- ~~Adding logging.~~
+- ~~Automatic creation of folders for the environment.~~
 - Other user requests.
 
 Preferably:
@@ -82,7 +83,8 @@ Preferably:
 
 ### 1.0.0+ (transition from Beta -> Release)
 - Changing the interface of the main window on the right.
-- Adding a text tab to the panel with minimal analysis by tracing.
+- Adding an analysis tab with information about the current trace (_example: the time when the maximum ping was last. The time of the last lost packet). **concept is being clarified**.
+- Saving already added hosts in the left panel (loading not the history, but the objects themselves).
 - Preloader in datagrid while data is being received into the table.
 - Illumination of the "hop" with a loss percentage of more than 2%.
 - Implementation of a separate library "NetWorkersAnalyst" for data analysis in a stream.
