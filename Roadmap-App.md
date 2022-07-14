@@ -1,7 +1,7 @@
 # RoadMap Apparat
 
 ## ru_RU
-### 0.0.1+ Alpha (Готово)
+### 0.0.1+ Alpha (**Готово**)
 - ~~Наброски дизайна .NET WPF~~
 - ~~Первичный функционал трассировки хоста.~~
 - ~~Миграция старых наработок анализа ответа ICMP.~~
@@ -9,21 +9,21 @@
 - ~~Тестовое подключение фреймворков с графиком.~~
 - ~~Настройка и тест sqllite~~
 
-### 0.1.0+ Alpha -> В работе.
+### 0.1.0+ Alpha (**Готово**).
 - ~~Многопоточная трассировка.~~
 - ~~Добавление юнит-тестов.~~
 - ~~Подключение библиотеки Material Desing~~
 - ~~Сохранение хостнеймов.~~
-- Рефакторинг кода.
+- ~~Рефакторинг кода.~~
 - ~~Добавление логирования.~~
 - ~~Автоматическое создание папок для окружения.~~
-- Иные запросы пользователей.
+- ~~Иные запросы пользователей.~~
 
 Желательно:
 - Миграция Services классов в отдельную библиотеку.
 - Написание тестов на отдельный "Бизнес" слой.
 
-### 1.0.0+ (переход из Beta -> Release)
+### 1.0.0+ (переход из Beta -> Release) -> **В работе**
 - Изменение интерфейса главного окна справа.
 - Добавление вкладки анализа, с информацией о текущей трассировки (_пример: время когда был максимальный пинг последний раз. Время последнего потеряного пакета_). **концепция уточняется**.
 - Сохранение в левой панели уже добавленных хостов (подгрузка не истории, а самих объектов).
@@ -59,7 +59,7 @@
 ***
 
 ## en-US
-### 0.0.1+ Aplha (Done)
+### 0.0.1+ Aplha (**Done**)
 - ~~Design sketches .NET WPF~~
 - ~~Primary host tracing functionality.~~
 - ~~Migration of old developments of ICMP response analysis.~~
@@ -67,21 +67,21 @@
 - ~~Test connection of frameworks with a graph.~~
 - ~~sqllite setup and test~~
 
-### 0.1.0+ Alpha -> In Progress.
+### 0.1.0+ Alpha (**Done**)
 - ~~Multithreaded tracing.~~
 - ~~Adding unit tests.~~
 - ~~Connecting the Material Desing library~~
 - ~~Saving hostnames.~~
-- Code refactoring.
+- ~~Code refactoring.~~
 - ~~Adding logging.~~
 - ~~Automatic creation of folders for the environment.~~
-- Other user requests.
+- ~~Other user requests.~~
 
 Preferably:
 - Migration of Services classes to a separate library.
 - Writing tests on a separate "Business" layer.
 
-### 1.0.0+ (transition from Beta -> Release)
+### 1.0.0+ (transition from Beta -> Release) -> **In Progress**
 - Changing the interface of the main window on the right.
 - Adding an analysis tab with information about the current trace (_example: the time when the maximum ping was last. The time of the last lost packet). **concept is being clarified**.
 - Saving already added hosts in the left panel (loading not the history, but the objects themselves).
