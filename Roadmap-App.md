@@ -34,6 +34,7 @@
 
 Желательно:
 - Создание боковой панели в виде "дерева".
+- Создание папок в левой панели.
 
 ### 1.1.0+
 - Разработка концепции хранения данных о потерях в БД.
@@ -92,6 +93,7 @@ Preferably:
 
 Preferably:
 - Creating a sidebar in the form of a "tree".
+- Create folders in the left panel.
 
 ### 1.1.0+
 - Development of the concept of storing data about losses in the database.
