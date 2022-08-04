@@ -24,27 +24,29 @@
 - Написание тестов на отдельный "Бизнес" слой.
 
 ### 1.0.0+ (переход из Beta -> Release) -> **В работе**
-- Изменение интерфейса главного окна справа.
+- ~~Изменение интерфейса главного окна справа.~~
 - Добавление вкладки анализа, с информацией о текущей трассировки (_пример: время когда был максимальный пинг последний раз. Время последнего потерянного пакета_). **концепция уточняется**.
 - Сохранение в левой панели уже добавленных хостов (подгрузка не истории, а самих объектов).
-- Прелоадер в datagrid пока идет получение данных в таблицу.
-- Подсветка "хопа" с процентом потерь более 2%.
+- ~~Прелоадер в datagrid пока идет получение данных в таблицу.~~
 - Внедрение отдельной библиотеки "NetWorkersAnalyst" для анализа данных в потоке.
 - Иные запросы пользователей.
 
 Желательно:
-- Создание боковой панели в виде "дерева".
-- Создание папок в левой панели.
-- Добавление информации о whoip по каждому хопу.
+- ~~Создание боковой панели в виде "дерева".~~
+- ~~Создание папок в левой панели.~~
+
 
 ### 1.1.0+
 - Разработка концепции хранения данных о потерях в БД.
 - Подключение графика (без динамического обновления) и связывание его с данными БД.
 - Нагрузочные трассировки.
+- Подсветка "хопа" с процентом потерь более 2%.
+
 
 Желательно:
 - Миграция Services классов в отдельную библиотеку.(если не была сделана ранее).
 - Написание тестов на отдельный "Бизнес" слой.
+- Добавление информации о whoip по каждому хопу.
 
 ### 1.2.0+
 - Введение новых функций "NetWorkersAnalyst" как оповещение о потерях на хопе.
@@ -87,16 +89,16 @@ Preferably:
 - Writing tests on a separate "Business" layer.
 
 ### 1.0.0+ (transition from Beta -> Release) -> **In Progress**
-- Changing the interface of the main window on the right.
+- ~~Changing the interface of the main window on the right.~~
 - Adding an analysis tab with information about the current trace (_example: the time when the maximum ping was last. The time of the last lost packet). **concept is being clarified**.
 - Saving already added hosts in the left panel (loading not the history, but the objects themselves).
-- Preloader in datagrid while data is being received into the table.
+- ~~Preloader in datagrid while data is being received into the table.~~
 - Illumination of the "hop" with a loss percentage of more than 2%.
 - Implementation of a separate library "NetWorkersAnalyst" for data analysis in a stream.
 - Other user requests.
 
 Preferably:
-- Creating a sidebar in the form of a "tree".
+- ~~Creating a sidebar in the form of a "tree"~~.
 - Create folders in the left panel.
 
 ### 1.1.0+
