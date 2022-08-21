@@ -26,7 +26,7 @@
 ### 1.0.0+ (переход из Beta -> Release) -> **В работе**
 - ~~Изменение интерфейса главного окна справа.~~
 - Добавление вкладки анализа, с информацией о текущей трассировки (_пример: время когда был максимальный пинг последний раз. Время последнего потерянного пакета_). **концепция уточняется**.
-- Сохранение в левой панели уже добавленных хостов (погрузка не истории, а самих объектов).
+- ~~Сохранение в левой панели уже добавленных хостов (погрузка не истории, а самих объектов).~~
 - ~~Прелоадер в datagrid пока идет получение данных в таблицу.~~
 - ~~Внедрение отдельной библиотеки "NetWorkersAnalyst" для анализа данных в потоке.~~
 - ~~Подсветка "хопа" с процентом потерь более 2%.~~
@@ -92,7 +92,7 @@ Preferably:
 ### 1.0.0+ (transition from Beta -> Release) -> **In Progress**
 - ~~Changing the interface of the main window on the right.~~
 - Adding an analysis tab with information about the current trace (_example: the time when the maximum ping was last. The time of the last lost packet). **concept is being clarified**.
-- Saving already added hosts in the left panel (loading not the history, but the objects themselves).
+- ~~Saving already added hosts in the left panel (loading not the history, but the objects themselves).~~
 - ~~Preloader in datagrid while data is being received into the table.~~
 - ~~Illumination of the "hop" with a loss percentage of more than 2%.~~
 - ~~Implementation of a separate library "NetWorkersAnalyst" for data analysis in a stream.~~
