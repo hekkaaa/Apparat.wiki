@@ -109,7 +109,7 @@ Preferably:
 
 Preferably:
 - Migration of Services classes to a separate library.(if it has not been done before).
-- - Writing tests on a separate "Business" layer.
+- Writing tests on a separate "Business" layer.
 - Adding information about whoip for each hop.
 - Adding software installation.
 ***
